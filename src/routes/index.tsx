@@ -63,7 +63,7 @@ type SocialLink = {
 
 const socials: SocialLink[] = [
   {
-    name: "Facebook · Personal",
+    name: "Facebook · Josh Rod",
     handle: "Vida marcial & actoral",
     url: "https://www.facebook.com/share/1E4dwWifWj/",
     icon: Facebook,
